@@ -45,7 +45,7 @@ ALLOWED_ORIGINS = [ASSIGNED_ORIGIN, EXAM_PAGE_ORIGIN]
 RATE_LIMIT = 13            # requests
 RATE_WINDOW_SECONDS = 10   # per this many seconds
 
-LOGGED_IN_EMAIL = "harshita.arora@getvisitapp.com"
+LOGGED_IN_EMAIL = "26ds1000040@ds.study.iitm.ac.in"
 
 app = FastAPI(title="Ping Service")
 
